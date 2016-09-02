@@ -1,0 +1,19 @@
+Hieronder een set instellingen (Admin > Instellingen) die GeoNetwork beter geschikt maken voor de Nederlandse situatie.
+
+configuratie voor kaarten (dank opengeogroep voor aanbieden van deze service):
+
+```
+{"viewerMap":"","listOfServices":{"wms":[],"wmts":[]},"useOSM":false,"context":"","layer":{"url":"http://www.openbasiskaart.nl/mapcache/?","layers":"osm-nb","version":"1.1.1"},"projection":"EPSG:28992","projectionList":[{"code":"EPSG:28992","label":"RD new"},{"code":"EPSG:4326","label":"WGS84 (EPSG:4326)"}]}
+```
+
+Lijst met CRS
+
+```
+[{"code":"EPSG:28992","value":"+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.417,50.3319,465.552,-0.398957,0.343988,-1.8774,4.0725 +units=m +no_defs"}]
+```
+
+Configuratie per standaard:
+```
+{"iso19110":{"defaultTab":"default","displayToolTip":false,"related":{"display":true,"readonly":true,"categories":["dataset"]},"validation":{"display":true}},"iso19139":{"defaultTab":"default","displayToolTip":false,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]},"suggestion":{"display":true},"validation":{"display":true}},"iso19139.nl.geografie.1.3.1":{"defaultTab":"dutch-default","displayToolTip":true,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]},"suggestion":{"display":true},"validation":{"display":true}},"iso19139.nl.services.1.2.1":{"defaultTab":"default","displayToolTip":true,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]},"suggestion":{"display":true},"validation":{"display":true}},"dublin-core":{"defaultTab":"default","related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]}}}
+```
+
