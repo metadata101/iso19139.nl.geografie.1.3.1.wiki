@@ -6,3 +6,4 @@ Op de gebruikersgroep ontmoeting september 2016 bij gemeente Rotterdam is voorge
 
 Je kunt issues aanmaken (en meepraten over) op het issues gedeelte. Ook pull request worden bijzonder gewaardeerd :-)
 
+Bekijk hoe je op eenvoudige wijze mee kunt helpen in de ontwikkeling door mee te vertalen middels het [Geonetwork transifex project](https://github.com/metadata101/iso19139.nl.geografie.1.3.1/wiki/Nederlandse-vertaling)
