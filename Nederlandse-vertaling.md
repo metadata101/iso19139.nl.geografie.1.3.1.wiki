@@ -1,0 +1,1 @@
+Voor het vertalen van GeoNetwork gebruiken we het [transifex project](https://www.transifex.com/geonetwork). Van harte welkom om je daar in te schrijven en mee te helpen met het vertalen. Vooral in de beheer sectie zijn nog flink wat strings geautomatiseerd, en dus slecht, vertaald. En in de schema sectie zijn diverse strings nog niet vertaald.
