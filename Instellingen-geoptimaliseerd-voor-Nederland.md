@@ -9,7 +9,9 @@ configuratie voor kaarten (dank opengeogroep voor aanbieden van deze service):
         463000
     ],
     "context": "",
-    "layer": {},
+    "layer": {
+"url":"http://www.openbasiskaart.nl/mapcache/?","layers":"osm-nb","version":"1.1.1"
+},
     "listOfServices": {
         "wms": [],
         "wmts": []
