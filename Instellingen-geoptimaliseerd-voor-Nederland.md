@@ -49,9 +49,9 @@ Configuratie per standaard:
 {"defaultTab":"default","displayToolTip":false,"related":{"display":true,"readonly":true,"categories":["dataset"]},"validation":{"display":true}},
 "iso19139":
 {"defaultTab":"default","displayToolTip":false,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]},"suggestion":{"display":true},"validation":{"display":true}},
-"iso19139.nl.geografie.1.3.1":{"defaultTab":"default","displayToolTip":true,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]},"suggestion":{"display":true},"validation":{"display":true}},
-"iso19139.nl.services.1.2.1":{"defaultTab":"default","displayToolTip":true,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]},"suggestion":{"display":true},"validation":{"display":true}},
-"dublin-core":{"defaultTab":"default","related":{"display":true,"readonly":false,"categories":["parent","onlinesrc"]}}}
+"iso19139.nl.geografie.1.3.1":{"defaultTab":"default","displayToolTip":true,"related":{"display":true,"readonly":false,"categories":["parent","onlinesrc","service"]},"suggestion":{"display":true},"validation":{"display":true}},
+"iso19139.nl.services.1.2.1":{"defaultTab":"default","displayToolTip":true,"related":{"display":true,"readonly":false,"categories":["onlinesrc","dataset"]},"suggestion":{"display":true},"validation":{"display":true}},
+"dublin-core":{"defaultTab":"default","related":{"display":true,"readonly":false,"categories":["onlinesrc"]}}}
 ```
 
 Nog wat algemene installatie tips (zie ook http://geonetwork-opensource.org/manuals/trunk/eng/users/maintainer-guide/installing)
